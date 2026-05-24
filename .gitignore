@@ -1,0 +1,10 @@
+*.exe
+*.o
+test/*.exe
+test/*.cpp
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+cmake-build-/
+build/
